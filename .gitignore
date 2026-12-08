@@ -1,0 +1,7 @@
+/target
+/firmware/target
+**/*.rs.bk
+*.dxf
+*.stl
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "protocol",
+    "companion",
+    "sim",
+]
+exclude = [
+    "firmware",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+serde = { version = "1.0", default-features = false, features = ["derive"] }
+postcard = { version = "1.0", default-features = false }
+tokio = { version = "1.41", features = ["full"] }
+nalgebra = "0.33"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
